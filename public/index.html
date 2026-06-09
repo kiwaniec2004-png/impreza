@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galeria Imprezy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>📸 Galeria Imprezy</h1>
+
+<div class="upload-box">
+
+<input
+type="text"
+id="partyCode"
+placeholder="Kod imprezy">
+
+<input
+type="file"
+id="photoInput"
+accept="image/*">
+
+<button onclick="uploadPhoto()">
+Dodaj zdjęcie
+</button>
+
+</div>
+
+<a href="/download-all">
+Pobierz wszystkie zdjęcia
+</a>
+
+<div id="gallery"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
